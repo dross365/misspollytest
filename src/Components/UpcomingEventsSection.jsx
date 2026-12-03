@@ -1,5 +1,5 @@
 import React from 'react'
-import novemberEvent from '../assets/novemberEvent.jpeg'
+import christmasEvents from '../assets/christmasEvents.jpeg'
 
 const UpcomingEventsSection = () => {
   return (
@@ -19,10 +19,10 @@ const UpcomingEventsSection = () => {
         </div> */}
         <div>
           <h2 className='uppercase tracking-widest text-2xl text-center'>
-            november event
+            christmas events
           </h2>
           <img
-            src={novemberEvent}
+            src={christmasEvents}
             alt='november event'
             className='block mx-auto max-w-[80%] lg:max-w-[40%] h-auto rounded-lg shadow-lg my-3'
           />
