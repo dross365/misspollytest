@@ -1,5 +1,5 @@
 import React from 'react'
-import lunchMenu from '../assets/lunch_menu.jpeg'
+import lunchMenu from '../assets/decemberLunchMenu.jpeg'
 import currentMenu from '../assets/decemberMenu.jpeg'
 
 const CurrentMenuSection = () => {
